@@ -1,2 +1,2 @@
 # cinema
-Telegram bot, which check and propose films.
+Telegram bot, which checks and propose films.
